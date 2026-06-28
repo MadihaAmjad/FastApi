@@ -1,0 +1,23 @@
+#  pip freeze: 
+
+# that command is used to get the all install dependencies 
+ 
+#  to start the server:
+ 
+#  uvicorn main:app
+# fastapi dev main.py -> that is main command to run the server
+# fastapi dev main.py --reload -> to reload the server automatically after the cahnages if we didn't add it then we have to restart the server agan after changes otherwise changes will be not appear
+
+# to access the api documentation -> http://127.0.0.1:8000/docs 
+# http://127.0.0.1:8000/redoc
+ #methods
+#pydantic model class to design the scehma of api
+# f string
+# CRUD operations of API
+#decorator in fast api
+
+# refrence 
+# pydentic doc: https://pydantic.dev/docs/validation/1.10/usage/types/
+#Fast api : https://fastapi.tiangolo.com/tutorial/first-steps/#step-5-return-the-content
+
+ 
